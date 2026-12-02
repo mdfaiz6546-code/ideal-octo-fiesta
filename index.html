@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CAFE ADDA | Café in Rudauli, Ayodhya</title>
+<meta id="meta-desc" name="description" content="CAFE ADDA in Katra, Trivedi Complex, Rudauli, Ayodhya. Pizza, burgers, fast food, coffee, shakes and desserts. Good Food, Great Vibes, Better Together.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <a class="logo" href="#home" aria-label="CAFE ADDA">CAFE <span>ADDA</span></a>
+  <button class="lang-toggle" id="lang-toggle" type="button" aria-label="Change language / भाषा बदलें">
+    <span data-l="en">EN</span> / <span data-l="hi">हिंदी</span>
+  </button>
+  <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+  <nav class="nav" id="nav">
+    <a href="#home" data-i18n="navHome">Home</a>
+    <a href="#about" data-i18n="navAbout">About</a>
+    <a href="#menu" data-i18n="navMenu">Menu</a>
+    <a href="#gallery" data-i18n="navGallery">Gallery</a>
+    <a href="#location" data-i18n="navLocation">Location</a>
+    <a href="#contact" data-i18n="navContact">Contact</a>
+  </nav>
+  <a class="btn btn-gold header-wa" data-whatsapp data-i18n="waBtn" href="#" target="_blank" rel="noopener">WhatsApp</a>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-text">
+    <p class="script" data-i18n="welcome">Welcome to</p>
+    <h1>CAFE <span>ADDA</span></h1>
+    <p class="tagline" data-i18n="tagline">Good Food • Great Vibes • Better Together</p>
+    <p class="lead" data-i18n="lead">A place to enjoy good food, refreshing drinks and time with the people you like.</p>
+    <div class="actions">
+      <a class="btn btn-gold" href="#menu" data-i18n="explore">Explore Menu</a>
+      <a class="btn btn-line" data-maps data-i18n="findUs" href="#" target="_blank" rel="noopener">Find Us</a>
+    </div>
+  </div>
+  <img class="hero-img" src="assets/interior.svg" data-i18n-alt="altInterior" alt="">
+</section>
+
+<section class="section" id="popular">
+  <h2 data-i18n="popular">Popular Food &amp; Drinks</h2>
+  <div class="grid" id="popular-grid"></div>
+</section>
+
+<section class="section dark" id="menu">
+  <h2 data-i18n="menuTitle">Our Menu</h2>
+  <p class="note" data-i18n="menuNote">Draft menu. Items and prices to be confirmed by the restaurant.</p>
+  <div class="tabs" id="menu-tabs" role="tablist"></div>
+  <div class="grid" id="menu-grid"></div>
+</section>
+
+<section class="section about" id="about">
+  <img src="assets/interior.svg" data-i18n-alt="altSeating" alt="">
+  <div>
+    <h2 data-i18n="aboutTitle">About CAFE ADDA</h2>
+    <p data-i18n="aboutText">CAFE ADDA is a café in Katra, Trivedi Complex, Rudauli, serving pizza, burgers, fast food, coffee, shakes and desserts.</p>
+    <p class="todo" data-i18n="aboutTodo">[To confirm with owner: story, opening hours and specialities.]</p>
+  </div>
+</section>
+
+<section class="section dark" id="gallery">
+  <h2 data-i18n="galleryTitle">Gallery</h2>
+  <p class="note" data-i18n="galleryNote">Temporary placeholders. Real photos of the restaurant will replace these.</p>
+  <div class="gallery" id="gallery-grid"></div>
+</section>
+
+<!-- OFFERS: hidden until the restaurant confirms real offers. Remove "hidden" to show. -->
+<section class="section" id="offers" hidden>
+  <h2 data-i18n="offersTitle">Special Offers</h2>
+</section>
+
+<!-- REVIEWS: hidden until real customer reviews are provided with permission. -->
+<section class="section" id="reviews" hidden>
+  <h2 data-i18n="reviewsTitle">Customer Reviews</h2>
+</section>
+
+<section class="section" id="location">
+  <h2 data-i18n="locTitle">Find Us</h2>
+  <div class="two">
+    <div>
+      <p class="addr" data-i18n="addr">Katra, Trivedi Complex,
+Rudauli, Ayodhya,
+Uttar Pradesh, India</p>
+      <a class="btn btn-gold" data-maps data-i18n="viewMaps" href="#" target="_blank" rel="noopener">View on Google Maps</a>
+    </div>
+    <iframe id="map" title="CAFE ADDA" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+  </div>
+</section>
+
+<section class="section dark contact" id="contact">
+  <h2 data-i18n="contactTitle">Contact</h2>
+  <p class="phone"><a data-tel href="#"></a></p>
+  <a class="btn btn-wa" data-whatsapp data-i18n="chatWa" href="#" target="_blank" rel="noopener">Chat on WhatsApp</a>
+  <p class="todo" data-i18n="contactTodo">[To confirm: this number belongs to the restaurant and is on WhatsApp.]</p>
+</section>
+</main>
+
+<footer class="footer">
+  <p id="rights"></p>
+  <p class="todo" data-i18n="footerDraft">Draft for owner review. Not yet the official website.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
